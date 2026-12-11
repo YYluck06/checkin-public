@@ -18,7 +18,7 @@
 
 | Secret | 说明 |
 |---|---|
-| `PRIVATE_REPO_TOKEN` | 能读私有库 `YYluck06/checkin` 的 PAT（Fine-grained，只勾 Contents: Read） |
+| `PRIVATE_REPO_SSH_KEY` | 只读部署密钥（已配置），用于检出私有库 `YYluck06/checkin` |
 
 ### 签到凭据（二选一）
 
