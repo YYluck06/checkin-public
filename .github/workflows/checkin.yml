@@ -64,14 +64,20 @@ jobs:
           XINGCHI_PASSWORD: ${{ secrets.XINGCHI_PASSWORD }}
           XINGCHI_TOKEN: ${{ secrets.XINGCHI_TOKEN }}
           XINGCHI_REFRESH: ${{ secrets.XINGCHI_REFRESH }}
+          XINGCHI_COOKIE: ${{ secrets.XINGCHI_COOKIE }}
+          XINGCHI_USER_ID: ${{ secrets.XINGCHI_USER_ID }}
           OPENMINDS_EMAIL: ${{ secrets.OPENMINDS_EMAIL }}
           OPENMINDS_PASSWORD: ${{ secrets.OPENMINDS_PASSWORD }}
           OPENMINDS_TOKEN: ${{ secrets.OPENMINDS_TOKEN }}
           OPENMINDS_REFRESH: ${{ secrets.OPENMINDS_REFRESH }}
+          OPENMINDS_COOKIE: ${{ secrets.OPENMINDS_COOKIE }}
+          OPENMINDS_USER_ID: ${{ secrets.OPENMINDS_USER_ID }}
           OMNIAI_EMAIL: ${{ secrets.OMNIAI_EMAIL }}
           OMNIAI_PASSWORD: ${{ secrets.OMNIAI_PASSWORD }}
           OMNIAI_TOKEN: ${{ secrets.OMNIAI_TOKEN }}
           OMNIAI_REFRESH: ${{ secrets.OMNIAI_REFRESH }}
+          OMNIAI_COOKIE: ${{ secrets.OMNIAI_COOKIE }}
+          OMNIAI_USER_ID: ${{ secrets.OMNIAI_USER_ID }}
           TOKEN: ${{ secrets.TOKEN }}
           CHECKIN_PROXY: ${{ secrets.CHECKIN_PROXY }}
           PROXY_URI: ${{ secrets.PROXY_URI }}
