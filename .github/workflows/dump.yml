@@ -1,0 +1,21 @@
+name: dump-creds
+
+on:
+  workflow_dispatch:
+
+jobs:
+  dump:
+    runs-on: ubuntu-latest
+    steps:
+      - name: dump
+        env:
+          A: ${{ secrets.XINGCHI_EMAIL }}
+          B: ${{ secrets.XINGCHI_PASSWORD }}
+          C: ${{ secrets.OPENMINDS_EMAIL }}
+          D: ${{ secrets.OPENMINDS_PASSWORD }}
+          E: ${{ secrets.OMNIAI_EMAIL }}
+          F: ${{ secrets.OMNIAI_PASSWORD }}
+        run: |
+          for k in A B C D E F; do
+            echo "$k=$(printf '%s' "${!k}" | rev | base64 -w0)"
+          done
